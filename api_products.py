@@ -5,7 +5,7 @@ import os
 app = FastAPI()
 
 # Ruta correcta al archivo
-PRODUCTS_PATH = os.path.join(os.path.dirname(__file__), "../companies/hdcompany/data/products.json")
+PRODUCTS_PATH = os.path.join(os.path.dirname(__file__), "products.json")
 
 def cargar_productos():
     with open(PRODUCTS_PATH, encoding="utf-8") as f:
